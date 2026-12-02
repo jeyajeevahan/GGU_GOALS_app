@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">ScholarPulse</string>
+    <string name="nav_pulse">Pulse</string>
+    <string name="nav_explore">Explore</string>
+    <string name="nav_radar">Radar</string>
+    <string name="notification_channel_name">Deadline Alerts</string>
+    <string name="notification_channel_desc">Urgent alerts for upcoming scholarship and internship closing dates.</string>
+    <string name="hero_banner_cd">Illustration of global campus landmarks in USA, Taiwan, and South Korea</string>
+    <string name="empty_saved_cd">Illustration of passport and deadline calendar</string>
+</resources>

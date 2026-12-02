@@ -1,0 +1,6 @@
+{
+  "name": "ScholarPulse",
+  "description": "Daily tracker for global scholarships, internships, and mobility programs for Indian students across the US, Taiwan, and South Korea with closing-date dashboards and deadline alerts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
